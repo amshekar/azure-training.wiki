@@ -20,7 +20,7 @@
 	Describe subscription management, support, and billing.
 
 **Module 2: Microsoft Azure management tools**
-This module explains Azure PowerShell and its use in managing Azure subscriptions. It also describes the Azure Software Development Kit (SDK) and the Azure cross-platform command-line interface, and explains their benefits and uses.
+  This module explains Azure PowerShell and its use in managing Azure subscriptions. It also describes the Azure Software Development Kit (SDK) and the Azure cross-platform command-line interface, and explains their benefits and uses.
 
 **Lessons**
 
@@ -37,7 +37,7 @@ This module explains Azure PowerShell and its use in managing Azure subscription
 	Describe the Azure SDK and the Azure CLI.
 
 **Module 3: Virtual machines in Microsoft Azure**
-This module explains how to use Azure to deploy virtual machines. It also explains the highly available and scalable configuration of Azure virtual machines, and the management of virtual machine disks by using Azure.
+   This module explains how to use Azure to deploy virtual machines. It also explains the highly available and scalable configuration of Azure virtual machines, and the management of virtual machine disks by using Azure.
 
 **Lessons**
 
@@ -54,7 +54,7 @@ This module explains how to use Azure to deploy virtual machines. It also explai
 •	Configure disks.
 
 **Module 4: Web Apps and cloud services**
-This module explains how to create, configure, and monitor Web apps by using Azure. It also describes the creation and deployment of Cloud Services on Azure.
+   This module explains how to create, configure, and monitor Web apps by using Azure. It also describes the creation and deployment of Cloud Services on Azure.
 
 **Lessons**
 
@@ -72,7 +72,7 @@ This module explains how to create, configure, and monitor Web apps by using Azu
 •	Create and deploy PaaS cloud services.
 
 **Module 5: Creating and configuring virtual networks**
-This module explains Azure virtual networks and how to create them. It also covers variety of virtual network components, focusing in particular on Azure load balancers.
+   This module explains Azure virtual networks and how to create them. It also covers variety of virtual network components, focusing in particular on Azure load balancers.
 
 **Lessons**
 
@@ -91,7 +91,7 @@ This module explains Azure virtual networks and how to create them. It also cove
 •	Describe Azure Load Balancers.
 
 **Module 6: Cloud storage**
-This module explains the use of cloud storage and its benefits. It also explains how to create, manage, and configure cloud storage in Azure.
+   This module explains the use of cloud storage and its benefits. It also explains how to create, manage, and configure cloud storage in Azure.
 
 **Lessons**
 
@@ -108,7 +108,7 @@ This module explains the use of cloud storage and its benefits. It also explains
 •	Create and manage storage.
 
 **Module 7: Microsoft Azure databases**
-This module explains the options available for storing relational data in Azure. It also explains how to use Microsoft Azure SQL Database to create, configure, and manage SQL databases in Azure.
+   This module explains the options available for storing relational data in Azure. It also explains how to use Microsoft Azure SQL Database to create, configure, and manage SQL databases in Azure.
 
 **Lessons**
 
@@ -126,7 +126,7 @@ Creating a SQL Database in Azure
 
 
 **Module 8: Creating and managing Azure AD**
-This module explains how to use Azure AD and Azure Multi-Factor Authentication to enhance security. It explains how to create users, domains, and tenants in Azure AD, and how to use Multi-Factor Authentication and single sign-on (SSO).
+    This module explains how to use Azure AD and Azure Multi-Factor Authentication to enhance security. It explains how to create users, domains, and tenants in Azure AD, and how to use Multi-Factor Authentication and single sign-on (SSO).
 
 **Lessons**
 
