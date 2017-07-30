@@ -41,88 +41,88 @@
 
 **Lessons**
 
-•	Creating and configuring VMs
-•	Configure disks
+	Creating and configuring VMs
+	Configure disks
 **Lab : Creating a VM in Azure**
 
-•	Create a VM from the Azure Portal by using an Azure Marketplace image
-•	Verify the functionality of the VM
-•	Configure storage of a VM
+	Create a VM from the Azure Portal by using an Azure Marketplace image
+	Verify the functionality of the VM
+	Configure storage of a VM
 **After completing this module, will be able to:**
 
-•	Create and configure VMs.
-•	Configure disks.
+	Create and configure VMs.
+	Configure disks.
 
 **Module 4: Web Apps and cloud services**
    This module explains how to create, configure, and monitor Web apps by using Azure. It also describes the creation and deployment of Cloud Services on Azure.
 
 **Lessons**
 
-•	Creating and configuring web apps
-•	Deploying and monitoring web apps
-•	Creating and deploying PaaS cloud services
+	Creating and configuring web apps
+	Deploying and monitoring web apps
+	Creating and deploying PaaS cloud services
 **Lab : Web Apps and cloud services**
 
-•	Creating and configuring a WordPress web app
-•	Create a cloud service
+	Creating and configuring a WordPress web app
+	Create a cloud service
 **After completing this module, will be able to:**
 
-•	Create and configure web apps.
-•	Deploy and monitor web apps.
-•	Create and deploy PaaS cloud services.
+	Create and configure web apps.
+	Deploy and monitor web apps.
+	Create and deploy PaaS cloud services.
 
 **Module 5: Creating and configuring virtual networks**
    This module explains Azure virtual networks and how to create them. It also covers variety of virtual network components, focusing in particular on Azure load balancers.
 
 **Lessons**
 
-•	Getting started with virtual networks
-•	Creating a virtual network
-•	Getting started with Azure Load Balancers
+	Getting started with virtual networks
+	Creating a virtual network
+	Getting started with Azure Load Balancers
 **Lab : **
 
-  Create a virtual network
-•	Creating a virtual network
-•	Verifying virtual network functionality
+        Create a virtual network
+	Creating a virtual network
+	Verifying virtual network functionality
 **After completing this module, will be able to:**
 
-•	Explain virtual networks.
-•	Create a virtual network.
-•	Describe Azure Load Balancers.
+	Explain virtual networks.
+	Create a virtual network.
+	Describe Azure Load Balancers.
 
 **Module 6: Cloud storage**
    This module explains the use of cloud storage and its benefits. It also explains how to create, manage, and configure cloud storage in Azure.
 
 **Lessons**
 
-•	Understanding cloud storage
-•	Create and manage storage
+	Understanding cloud storage
+	Create and manage storage
 **Lab :**
 
- Configure Azure Storage
-•	Create an Azure Storage account
-•	Create and manage blobs
+        Configure Azure Storage
+	Create an Azure Storage account
+	Create and manage blobs
 **After completing this module, will be able to:**
 
-•	Understand cloud storage.
-•	Create and manage storage.
+	Understand cloud storage.
+	Create and manage storage.
 
 **Module 7: Microsoft Azure databases**
    This module explains the options available for storing relational data in Azure. It also explains how to use Microsoft Azure SQL Database to create, configure, and manage SQL databases in Azure.
 
 **Lessons**
 
-•	Understanding options for relational database deployment
-•	Creating and connecting to Azure SQL databases
+	Understanding options for relational database deployment
+	Creating and connecting to Azure SQL databases
 **Lab : **
 
-Creating a SQL Database in Azure
-•	Create a new Azure SQL database in Azure and configure SQL Server firewall rules
-•	Manage content of an Azure SQL database by using SQL Server Management Studio
+        Creating a SQL Database in Azure
+	Create a new Azure SQL database in Azure and configure SQL Server firewall rules
+	Manage content of an Azure SQL database by using SQL Server Management Studio
 **After completing this module, will be able to:**
 
-•	Understand relational database deployment options.
-•	Create and connect to Azure SQL Databases.
+	Understand relational database deployment options.
+	Create and connect to Azure SQL Databases.
 
 
 **Module 8: Creating and managing Azure AD**
@@ -130,15 +130,15 @@ Creating a SQL Database in Azure
 
 **Lessons**
 
-•	Overview of Azure AD
-•	Manage Azure AD authentication
+	Overview of Azure AD
+	Manage Azure AD authentication
 **Lab :**
 
- Create users in Azure Active Directory tenants
-•	Create users in Azure AD
-•	Create a new Azure AD Tenant and a custom DNS domain
+        Create users in Azure Active Directory tenants
+	Create users in Azure AD
+	Create a new Azure AD Tenant and a custom DNS domain
 **After completing this module, will be able to:**
 
-•	Describe Azure AD.
-•	Manage Azure AD authentication.
+	Describe Azure AD.
+	Manage Azure AD authentication.
 
