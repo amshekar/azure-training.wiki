@@ -2,18 +2,18 @@ Module 1: Getting Started with Microsoft Azure
 This module introduces to cloud services and the various Azure services. It describes how to use the Azure portal to access and manage Azure services, and to manage Azure subscription and billing.
 
 Lessons
-•	What is cloud computing?
-•	What is Azure?
-•	Managing Azure
-•	Subscription management, support, and billing
+	What is cloud computing?
+	What is Azure?
+	Managing Azure
+	Subscription management, support, and billing
 Lab : Using the Azure portals
-•	Customizing the Azure portal interface
-•	Viewing billing, usage, and quotas data
+	Customizing the Azure portal interface
+	Viewing billing, usage, and quotas data
 After completing this module, students will be able to:
-•	Describe cloud computing.
-•	Describe Azure.
-•	Manage Azure.
-•	Describe subscription management, support, and billing.
+	Describe cloud computing.
+	Describe Azure.
+	Manage Azure.
+	Describe subscription management, support, and billing.
 
 Module 2: Microsoft Azure management tools
 This module explains Azure PowerShell and its use in managing Azure subscriptions. It also describes the Azure Software Development Kit (SDK) and the Azure cross-platform command-line interface, and explains their benefits and uses.
