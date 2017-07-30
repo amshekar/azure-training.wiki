@@ -8,6 +8,9 @@ Cloud Development
     * Azure’s Platform-as-a-Service (PaaS) solutions with Azure App Service.
     * How to deploy web applications quickly and easily.
 2. Azure Application Deployment and Management 
+    * Containers
+    * Azure Container service
+    * Service Fabric
 3. Microsoft Azure App Service 
    * different app types support by App Service
    * different deployment models, managing apps, securing apps, 
@@ -19,3 +22,7 @@ Cloud Development
    * Implementing continuous deployment and resource automation scenarios.
    * Testing, Debugging, and Logging for Azure App Service Web Apps
 5. Developing IoT Solutions with Azure IoT 
+   * IoT and the Azure IoT Hub technologies.
+   * Data Analysis and Azure Stream Analytics. 
+   * Data Storage and Visualization with DocumentDB and Power BI.
+   * Remote Device Management.
