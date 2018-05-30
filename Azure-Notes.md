@@ -13,3 +13,7 @@ Key valut service to store the connection strings
 Sstore => store simple for the hybrid cloud storage 
 
 Poly => retry policy
+
+WebApp - Webserver as a plotform
+WebJob-background as a service
+Performance test not support by deployment slots
