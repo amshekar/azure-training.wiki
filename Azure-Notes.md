@@ -17,5 +17,8 @@ Poly => retry policy
 WebApp - Webserver as a plotform
 WebJob-background as a service
 Performance test not support by deployment slots
+June/05
 
 VMDepot
+Sql server database migration strategy
+VM Configuration DSC(Desired state configuration)
