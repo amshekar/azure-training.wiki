@@ -22,3 +22,6 @@ June/05
 VMDepot
 Sql server database migration strategy
 VM Configuration DSC(Desired state configuration)
+
+epamlearn@outlook.com
+bvspg4311i
